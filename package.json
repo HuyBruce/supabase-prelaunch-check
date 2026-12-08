@@ -1,0 +1,32 @@
+{
+  "name": "supabase-prelaunch-check",
+  "version": "0.1.0",
+  "description": "Quick checks before you launch a Supabase app: secrets in your frontend build, tables anonymous visitors can read, RLS gaps.",
+  "type": "module",
+  "bin": {
+    "supabase-prelaunch-check": "bin/cli.mjs"
+  },
+  "files": [
+    "bin",
+    "src"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "supabase",
+    "rls",
+    "security",
+    "lovable",
+    "bolt",
+    "prelaunch"
+  ],
+  "author": "Huy Bruce",
+  "license": "MIT",
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.6.2"
+  }
+}

@@ -6,6 +6,8 @@ Three checks to run before you launch an app built on Supabase, especially one m
 2. **probe**: which tables can someone with no account read through your live API?
 3. **sql**: which tables have RLS off, which policies let everything through, which buckets are public?
 
+Most Supabase scanners read your code or your migrations, which tells you what you meant to configure. This one looks at what is actually live: the files you shipped, what your API answers, and the policies sitting in the database right now. They drift apart more than you'd think, especially when tables and policies get edited by hand in the Dashboard or by an AI builder. Running a static scanner and this one together covers both sides.
+
 No dependencies, Node 18+. Nothing is sent anywhere except the read-only requests `probe` makes to your own Supabase project. Secret values are never printed.
 
 ## Run it
